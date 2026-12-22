@@ -11,15 +11,29 @@
 
 ### Sobre mim
 
-Desenvolvedor Full-Stack Freelancer de Angola.  
-Especializado em desenvolvimento Web, Mobile, Desktop e Games.  
-Trabalho com automação, análise de dados e criação de agentes de IA.  
-Domínio em HTML, CSS, JavaScript, TypeScript, Python, Java, Kotlin, C e C++.  
-Experiência com bancos de dados SQL e NoSQL, Git e Docker.  
-Foco em soluções práticas, código limpo e entrega de valor real.  
-Sempre em evolução técnica e aberto a novos desafios.  
-Disponível para projetos freelance e colaboração.
+Sou Edvaldo Valódia Ndonga (Edvaldo Quinglish), programador e desenvolvedor de software angolano, com percurso na tecnologia iniciado em 2019.
 
+A minha jornada começou na robótica, passando por hardware, electrónica, mecatrónica e programação. Em 2022, expandi os meus estudos para o desenvolvimento web e inteligência artificial.
+
+Tenho interesse e actuação multidisciplinar em:
+
+- Desenvolvimento Web, Mobile e Desktop.
+- Inteligência Artificial, Machine Learning e Agentes de IA.
+- DevOps, Cloud Computing e automação.
+- Arquitectura de software e engenharia de software.
+- Análise de dados e bases de dados.
+- Design gráfico e UI/UX.
+- Robótica, electrónica e mecatrónica.
+- Desenvolvimento de jogos (Game Development).
+- Cibersegurança e segurança de aplicações.
+
+As minhas linguagens favoritas são Python, Java, JavaScript, TypeScript, C e C++.
+
+Procuro desenvolver soluções tecnológicas funcionais, escaláveis e acessíveis, combinando diferentes áreas da engenharia e desenvolvimento de software.
+
+Actualmente, também trabalho na construção de projectos próprios, produtos SaaS e iniciativas tecnológicas através da Konda Software.
+
+Estou aberto a colaborações, projectos freelance e oportunidades de aprendizagem e desenvolvimento.
 ---
 
 ### Tecnologias
